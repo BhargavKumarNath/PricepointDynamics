@@ -39,4 +39,5 @@ Thumbs.db
 # Agent config
 .agent/
 project_refactor.md
+UI_refactor.md
 .gitignore
